@@ -1,0 +1,17 @@
+Manifest-Version: 1.0
+Created-By: Apache Maven 3.6.3
+Built-By: Pradeesh.K01
+Build-Jdk: 11.0.2
+Implementation-Title: hospital-portal-prod-phase2
+Implementation-Version: 0.0.1-SNAPSHOT
+Implementation-Vendor-Id: com.fa
+Implementation-Vendor: Pivotal Software, Inc.
+Implementation-URL: https://spring.io/projects/spring-boot/hospital-port
+ al-prod-phase2
+Main-Class: org.springframework.boot.loader.JarLauncher
+Start-Class: com.fa.HospitalPortalApplication
+Spring-Boot-Version: 2.3.0.RELEASE
+Spring-Boot-Classes: BOOT-INF/classes/
+Spring-Boot-Lib: BOOT-INF/lib/
+Spring-Boot-Classpath-Index: BOOT-INF/classpath.idx
+
